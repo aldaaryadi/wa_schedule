@@ -1,0 +1,8 @@
+{
+  "name": "wa-cron-trigger",
+  "version": "1.0.0",
+  "main": "trigger.js",
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}
